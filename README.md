@@ -88,10 +88,12 @@ For a run without questions, use the script in PowerShell 7 from the extracted f
 $tenantId = '<tenant GUID>'
 
 # One Microsoft Entra tenant
-./app/Invoke-CspSecurityAssessment.ps1 -GraphOnly -TenantId $tenantId -StartDate 2026-12-10 -EndDate 2026-12-14 -OutputPath $HOME/TenantAssessments
+./app/Invoke-CspSecurityAssessment.ps1 -GraphOnly -TenantId $tenantId `
+    -StartDate 2026-12-10 -EndDate 2026-12-14 -OutputPath $HOME/TenantAssessments
 
 # CSP partner tenant
-./app/Invoke-CspSecurityAssessment.ps1 -TenantId $tenantId -StartDate 2026-12-10 -EndDate 2026-12-14 -OutputPath $HOME/TenantAssessments
+./app/Invoke-CspSecurityAssessment.ps1 -TenantId $tenantId `
+    -StartDate 2026-12-10 -EndDate 2026-12-14 -OutputPath $HOME/TenantAssessments
 ```
 
 | Option | Effect |
