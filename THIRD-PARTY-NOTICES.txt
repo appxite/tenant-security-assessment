@@ -1,0 +1,42 @@
+THIRD-PARTY SOFTWARE IN THIS PACKAGE
+==============================================================================
+
+The package includes the two components below so that the report can be
+written without installing anything from the PowerShell Gallery. PowerShell,
+Azure CLI and Microsoft Excel are not part of the package.
+
+
+1. ImportExcel 7.8.10
+
+  Author      Douglas Finke
+  License     Apache License, Version 2.0
+  Text        app\Modules\ImportExcel\LICENSE.txt
+  Source      https://github.com/dfinke/ImportExcel
+  Location    app\Modules\ImportExcel
+
+  The package holds the files that the module loads at run time. Its
+  examples, help file, FAQ, testimonials, change log and stand-alone sample
+  scripts are left out. The included files are unchanged. In a signed
+  package the PowerShell files of the module also carry the Authenticode
+  signature block of the publisher of the package.
+
+
+2. EPPlus 4.5.3.2
+
+  Author      Jan Källman
+  License     GNU Lesser General Public License (LGPL)
+  Texts       licenses\LGPL-2.1.txt, licenses\LGPL-3.0.txt and
+              licenses\GPL-3.0.txt
+  Source      https://github.com/JanKallman/EPPlus
+  Location    app\Modules\ImportExcel\EPPlus.dll
+
+  EPPlus is the spreadsheet library that ImportExcel 7.8.10 contains. The
+  source files of this version state "either version 2.1 of the License, or
+  (at your option) any later version". The package entry for version 4.5.3.2
+  on nuget.org states LGPL-3.0-or-later. Version 3 of the LGPL adds
+  permissions to version 3 of the GNU General Public License, so that text
+  is included as well.
+
+  The library is an unmodified, separate file. The assessment loads it at
+  run time, and you can replace it with another build that has the same
+  interface. The complete source code is available at the address above.

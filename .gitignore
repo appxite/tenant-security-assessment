@@ -1,0 +1,12 @@
+# Assessment output holds personal data. Write it to a folder outside the repository.
+/PrivateReports/
+/TenantAssessments/
+*.xlsx
+*.jsonl
+*.done
+*.part
+
+# Build output
+/dist/
+*.zip
+*.zip.sha256

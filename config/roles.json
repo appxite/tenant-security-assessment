@@ -1,0 +1,35 @@
+{
+  "Version": "2026-12-15",
+  "Definitions": [
+    {
+      "Id": "9b895d92-2cd3-44c7-9d02-a6ac2d5ea5c3", "Name": "Application Administrator",
+      "Strict": true, "Broad": true, "Delegated": "Yes", "Application": "Excludes Microsoft Graph and Azure AD Graph",
+      "Reason": "Explicit GDAP consent prerequisite. Application credential management also creates indirect exposure."
+    },
+    {
+      "Id": "158c047a-c907-4556-b7ef-446551a6b5f7", "Name": "Cloud Application Administrator",
+      "Strict": true, "Broad": true, "Delegated": "Yes", "Application": "Excludes Microsoft Graph and Azure AD Graph",
+      "Reason": "Explicit GDAP consent prerequisite. Application credential management also creates indirect exposure."
+    },
+    {
+      "Id": "62e90394-69f5-4237-9190-012177145e10", "Name": "Global Administrator",
+      "Strict": false, "Broad": true, "Delegated": "Yes", "Application": "All APIs",
+      "Reason": "Broad Entra consent and role management. Not explicitly listed for Partner Center automated consent."
+    },
+    {
+      "Id": "e8611ab8-c189-46e8-94e1-60213ab1f814", "Name": "Privileged Role Administrator",
+      "Strict": false, "Broad": true, "Delegated": "Yes", "Application": "All APIs",
+      "Reason": "Broad Entra consent and role assignment power. Replaced in Partner Center automated consent prerequisites."
+    },
+    {
+      "Id": "d2562ede-74db-457e-a7b6-544e236ebb61", "Name": "AI Administrator",
+      "Strict": false, "Broad": true, "Delegated": "Conditional", "Application": "Conditional, excludes Microsoft Graph",
+      "Reason": "Entra consent guidance lists this role. Confirm actual policy and allowed actions before attributing authority."
+    },
+    {
+      "Id": "7be44c8a-adaf-4e2a-84d6-ab2649e08a13", "Name": "Privileged Authentication Administrator",
+      "Strict": false, "Broad": true, "Delegated": "No direct grant", "Application": "No direct grant",
+      "Reason": "Indirect exposure via authentication method management for privileged users."
+    }
+  ]
+}

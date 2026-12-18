@@ -1,0 +1,34 @@
+{
+  "Version": "1.2",
+  "OperationalWeights": {
+    "SubscriptionChange": 10,
+    "QuantityMovement": 20,
+    "ConsentReview": 10
+  },
+  "DirectoryWeights": {
+    "CredentialAdded": 30,
+    "CredentialOther": 10,
+    "UserCreated": 10,
+    "UserChange": 5,
+    "MembershipChange": 10,
+    "GroupChange": 5,
+    "RoleAssigned": 30,
+    "RoleOther": 10,
+    "PermissionGrant": 30,
+    "PermissionChange": 10,
+    "PolicyReduced": 30,
+    "PolicyChange": 10,
+    "SequenceBonus": 15,
+    "LinkedCustomer": 25
+  },
+  "Weights": {
+    "PrivilegedAssignment": 10,
+    "ConsentPrerequisites": 10,
+    "ChangeDuringExposure": 20,
+    "ConfirmedConsent": 30,
+    "LinkedChange": 15,
+    "SuspiciousChange": 25
+  },
+  "Thresholds": { "Low": 10, "Medium": 30, "High": 60, "Critical": 85 },
+  "SequenceHours": 24
+}
